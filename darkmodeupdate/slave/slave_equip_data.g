@@ -455,3 +455,20 @@ slave_9000009
         slotdata8 ("cosplay" ,0 ,169 ,"ui/slave/slot.dds" ,"engine")
         slotdata9 ("musical" ,0 ,280 ,"ui/slave/slot_custom.dds" ,"music")
         slotdata10 ("tail" ,0 ,415 ,"ui/slave/slot.dds" ,"portable_harpoon")
+
+slave_9000010
+    id 9000010
+    backimg "ui/slave/slave_2.dds"
+    coords (0, 0, 253, 471)
+    slotinfos
+        slotdata1 ("head" ,0 ,102 ,"ui/slave/slot_2.dds" ,"front")
+        slotdata2 ("neck" ,85 ,284 ,"ui/slave/slot_2.dds" ,"side")
+        slotdata3 ("chest" ,0 ,422 ,"ui/slave/slot_2.dds" ,"back")
+        slotdata4 ("undershirt" ,26 ,249 ,"ui/slave/slot_2.dds" ,"top")
+        slotdata5 ("ear_1" ,89 ,142 ,"ui/slave/slot_2.dds" ,"wheel")
+        slotdata6 ("ear_2" ,89 ,379 ,"ui/slave/slot_2.dds" ,"wheel")
+        slotdata7 ("underpants" ,-26 ,249 ,"ui/slave/slot_2.dds" ,"engine")
+        slotdata8 ("waist" ,0 ,178 ,"ui/slave/slot_2.dds" ,"equipment")
+        slotdata9 ("musical" ,0 ,320 ,"ui/slave/slot_custom.dds" ,"music")
+        slotdata10 ("cosplaylooks" ,-85 ,284 ,"ui/slave/slot_custom.dds" ,"skin")
+        slotdata11 ("stabilizer" ,-85 ,336 ,"ui/slave/slot_2.dds" ,"front_2")
